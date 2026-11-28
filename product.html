@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=7">
-<link rel="stylesheet" href="assets/extra.css?v=11">
+<link rel="stylesheet" href="assets/styles.css?v=9">
+<link rel="stylesheet" href="assets/extra.css?v=12">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -54,10 +54,10 @@
       <path id="templeR" d="M438 135 L512 156"/>
     </defs>
     <!-- lens glass -->
-    <use href="#lensL" fill="#4FE3C1" fill-opacity=".10"/>
-    <use href="#lensR" fill="#4FE3C1" fill-opacity=".10"/>
+    <use href="#lensL" fill="#6D4AFF" fill-opacity=".10"/>
+    <use href="#lensR" fill="#6D4AFF" fill-opacity=".10"/>
     <!-- frame made of 0s and 1s -->
-    <g font-family="ui-monospace,Consolas,Menlo,monospace" font-weight="700" font-size="17" fill="#4FE3C1">
+    <g font-family="ui-monospace,Consolas,Menlo,monospace" font-weight="700" font-size="17" fill="#6D4AFF">
       <text><textPath href="#lensL" textLength="425" lengthAdjust="spacing">0110100110010110100110010110011010010110100101100110</textPath></text>
       <text><textPath href="#lensR" textLength="425" lengthAdjust="spacing">1001011001101001011001101001100101101001011010011001</textPath></text>
       <text><textPath href="#bridge" textLength="86" lengthAdjust="spacing">01101001</textPath></text>
@@ -65,17 +65,17 @@
       <text><textPath href="#templeR" textLength="78" lengthAdjust="spacing">10010110</textPath></text>
     </g>
     <!-- eyes seen by the eye cameras -->
-    <g fill="none" stroke="#EDEFF2" stroke-width="2.5" opacity=".6">
+    <g fill="none" stroke="#17123A" stroke-width="2.5" opacity=".6">
       <circle cx="135" cy="160" r="17"/><circle cx="365" cy="160" r="17"/>
     </g>
-    <g fill="#EDEFF2" opacity=".65"><circle cx="135" cy="160" r="6"/><circle cx="365" cy="160" r="6"/></g>
+    <g fill="#17123A" opacity=".65"><circle cx="135" cy="160" r="6"/><circle cx="365" cy="160" r="6"/></g>
     <!-- leader lines -->
-    <g stroke="#B5BCC8" stroke-width="1.5" opacity=".55">
+    <g stroke="#6B6690" stroke-width="1.5" opacity=".55">
       <path d="M135 214 V232"/><path d="M365 214 V232"/><path d="M250 183 V232"/>
       <path d="M250 123 V96"/><path d="M36 126 V100"/>
     </g>
     <!-- sensors -->
-    <g fill="#FFB547">
+    <g fill="#2B59FF">
       <circle class="pulse" cx="135" cy="210" r="8"/><circle cx="135" cy="210" r="8"/>
       <circle class="pulse d2" cx="365" cy="210" r="8"/><circle cx="365" cy="210" r="8"/>
       <circle class="pulse d3" cx="250" cy="176" r="8"/><circle cx="250" cy="176" r="8"/>
@@ -83,28 +83,28 @@
       <circle class="pulse d2" cx="36" cy="126" r="8"/><circle cx="36" cy="126" r="8"/>
     </g>
     <!-- processor in the temple -->
-    <rect x="504" y="148" width="18" height="18" rx="4" fill="#10151D" stroke="#4FE3C1" stroke-width="2"/>
-    <rect x="508" y="152" width="10" height="10" rx="2" fill="#4FE3C1"/>
+    <rect x="504" y="148" width="18" height="18" rx="4" fill="#FFFFFF" stroke="#6D4AFF" stroke-width="2"/>
+    <rect x="508" y="152" width="10" height="10" rx="2" fill="#6D4AFF"/>
     <!-- data stream to phone -->
-    <path class="flow" d="M513 168 C540 188 540 208 513 228" fill="none" stroke="#FFB547" stroke-width="3" stroke-linecap="round"/>
-    <g font-family="ui-monospace,Consolas,Menlo,monospace" font-size="15" font-weight="700" fill="#FFB547">
+    <path class="flow" d="M513 168 C540 188 540 208 513 228" fill="none" stroke="#2B59FF" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="ui-monospace,Consolas,Menlo,monospace" font-size="15" font-weight="700" fill="#2B59FF">
       <text x="538" y="190">1</text><text x="544" y="208">0</text><text x="486" y="196">1</text>
     </g>
     <g transform="translate(488 228)">
-      <rect width="50" height="82" rx="9" fill="#10151D" stroke="#4FE3C1" stroke-width="3"/>
-      <rect x="8" y="10" width="34" height="10" rx="3" fill="#4FE3C1" fill-opacity=".4"/>
-      <rect x="8" y="26" width="34" height="10" rx="3" fill="#4FE3C1" fill-opacity=".4"/>
-      <rect x="8" y="42" width="22" height="10" rx="3" fill="#4FE3C1" fill-opacity=".4"/>
+      <rect width="50" height="82" rx="9" fill="#FFFFFF" stroke="#6D4AFF" stroke-width="3"/>
+      <rect x="8" y="10" width="34" height="10" rx="3" fill="#6D4AFF" fill-opacity=".4"/>
+      <rect x="8" y="26" width="34" height="10" rx="3" fill="#6D4AFF" fill-opacity=".4"/>
+      <rect x="8" y="42" width="22" height="10" rx="3" fill="#6D4AFF" fill-opacity=".4"/>
     </g>
     <!-- labels -->
-    <g font-family="Montserrat,system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="600" fill="#EDEFF2">
+    <g font-family="Montserrat,system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="600" fill="#17123A">
       <text x="135" y="256" text-anchor="middle">Eye camera</text>
       <text x="365" y="256" text-anchor="middle">Eye camera</text>
       <text x="250" y="256" text-anchor="middle">Heart rate</text>
       <text x="250" y="84" text-anchor="middle">Outward camera</text>
       <text x="6" y="88" text-anchor="start">Light sensor</text>
       <text x="552" y="128" text-anchor="end">Processor</text>
-      <text x="500" y="330" text-anchor="middle" font-size="17" fill="#B5BCC8">Phone app</text>
+      <text x="500" y="330" text-anchor="middle" font-size="17" fill="#6B6690">Phone app</text>
     </g>
   </svg>
   </div>
