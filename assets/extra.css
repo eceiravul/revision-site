@@ -73,3 +73,13 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 /* sub-page headers: lighter veil so the iris stays crisp */
 .hero.small{background:linear-gradient(rgba(10,14,42,.04),rgba(10,14,42,.14)),url(../images/80fec9e2.jpg) center/cover no-repeat}
 .hero.small h1,.hero.small .lead{text-shadow:0 1px 3px #000,0 2px 16px rgba(0,0,0,.95),0 0 32px rgba(0,0,0,.8)}
+
+/* About Us: medium purple instead of light lavender */
+.about .band{--text:#FFFFFF;--muted:#E0D9FF;--line:#43359E;--accent:#C9B8FF;--navy2:#1F1766;--blue1:#2F2582;--blue2:#C7D4FF}
+.about .band .card:not(.flat):nth-child(3n+1){background:#35248A;border-color:#503CA8}
+.about .band .card:not(.flat):nth-child(3n+2){background:#1D358C;border-color:#3450AC}
+.about .band .card:not(.flat):nth-child(3n){background:#4C3298;border-color:#6A4EB6}
+.about .band .card:not(.flat) h3{color:#fff}
+.about .band .card.flat{background:#2F2582}
+.about .band .avatar{background:#3A2E96;color:#fff}
+.about section.band{background:#1F1766}
