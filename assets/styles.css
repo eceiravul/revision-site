@@ -1,5 +1,5 @@
 :root{
-  --navy:#17104A; --navy2:#22176A; --blue1:#2D2280; --blue2:#9DB4FF;
+  --navy:#101A4E; --navy2:#22176A; --blue1:#2D2280; --blue2:#9DB4FF;
   --text:#FFFFFF; --muted:#D5CFF5; --line:#43359E; --accent:#B7A2FF; --warm:#7C9CFF;
   --max:1100px;
 }
@@ -13,7 +13,7 @@ a{color:var(--accent)}
 .skip:focus{left:8px;top:8px}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:rgba(23,16,74,.96);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:rgba(16,26,78,.96);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:36px;min-height:64px}
 .logo{font-weight:700;font-size:19px;color:var(--text);text-decoration:none;letter-spacing:.02em;white-space:nowrap}
 .logo span{color:var(--accent)}

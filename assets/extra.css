@@ -55,3 +55,17 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 @media (prefers-reduced-motion:reduce){.many-title,.chips li{animation:none}.many-title{background-position:0 0}}
 
 @media (min-width:861px){.g4.team{grid-template-columns:repeat(5,1fr)}}
+
+/* colour mix: deep blue sections alternate with light lavender ones */
+.band{--text:#1B1250;--muted:#463D78;--line:#CFC2F5;--accent:#6D4AFF;--navy2:#E9E2FF;--blue1:#FFFFFF;--blue2:#3347D1;color:var(--text)}
+.card:not(.flat):nth-child(3n+1){background:#3B2A96;border-color:#5946BC}
+.card:not(.flat):nth-child(3n+2){background:#1F3FA6;border-color:#3C5CC4}
+.card:not(.flat):nth-child(3n){background:#5B3DB5;border-color:#7A5DD0}
+.card:not(.flat) h3{color:#fff}
+.band .card:not(.flat):nth-child(3n+1){background:#fff;border-color:#CFC2F5}
+.band .card:not(.flat):nth-child(3n+2){background:#DCE4FF;border-color:#B9C8F8}
+.band .card:not(.flat):nth-child(3n){background:#D9CCFF;border-color:#BFA9F8}
+.band .card:not(.flat) h3{color:var(--blue2)}
+.band .slot{background:linear-gradient(110deg,#fff 30%,#F3EFFF 50%,#fff 70%);background-size:220% 100%}
+.band .avatar{background:#fff}
+.band .card.flat{background:#fff}
