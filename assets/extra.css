@@ -71,5 +71,5 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 .band .card.flat{background:#fff}
 
 /* sub-page headers: lighter veil so the iris stays crisp */
-.hero.small{background:linear-gradient(rgba(10,14,42,.22),rgba(10,14,42,.5)),url(../images/80fec9e2.jpg) center/cover no-repeat}
-.hero.small h1,.hero.small .lead{text-shadow:0 2px 12px rgba(0,0,0,.85)}
+.hero.small{background:linear-gradient(rgba(10,14,42,.04),rgba(10,14,42,.14)),url(../images/80fec9e2.jpg) center/cover no-repeat}
+.hero.small h1,.hero.small .lead{text-shadow:0 1px 3px #000,0 2px 16px rgba(0,0,0,.95),0 0 32px rgba(0,0,0,.8)}
