@@ -1,6 +1,6 @@
 :root{
-  --navy:#FFFFFF; --navy2:#F2EFFC; --blue1:#FFFFFF; --blue2:#2B59FF;
-  --text:#17123A; --muted:#4A4668; --line:#DDD6F3; --accent:#6D4AFF; --warm:#2B59FF;
+  --navy:#17104A; --navy2:#22176A; --blue1:#2D2280; --blue2:#9DB4FF;
+  --text:#FFFFFF; --muted:#D5CFF5; --line:#43359E; --accent:#B7A2FF; --warm:#7C9CFF;
   --max:1100px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -13,7 +13,7 @@ a{color:var(--accent)}
 .skip:focus{left:8px;top:8px}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:rgba(23,16,74,.96);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:36px;min-height:64px}
 .logo{font-weight:700;font-size:19px;color:var(--text);text-decoration:none;letter-spacing:.02em;white-space:nowrap}
 .logo span{color:var(--accent)}
@@ -34,11 +34,11 @@ p+p{margin-top:14px}
 
 /* hero */
 .hero{min-height:62vh;display:grid;align-items:center;text-align:center;padding:90px 0;
-  background:linear-gradient(rgba(109,74,255,.82),rgba(43,89,255,.82)),url(../images/80fec9e2.jpg) center/cover no-repeat,radial-gradient(circle at 70% 20%,#6D4AFF,#2B59FF 70%)}
+  background:linear-gradient(rgba(52,28,140,.86),rgba(20,40,150,.86)),url(../images/80fec9e2.jpg) center/cover no-repeat,radial-gradient(circle at 70% 20%,#341C8C,#142896 70%)}
 .hero.small{min-height:36vh;padding:64px 0}
 .hero h1+.lead{margin-left:auto;margin-right:auto}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;justify-content:center}
-.btn{display:inline-block;padding:13px 30px;border-radius:6px;font-weight:700;text-decoration:none;background:var(--accent);color:var(--navy);border:2px solid var(--accent)}
+.btn{display:inline-block;padding:13px 30px;border-radius:6px;font-weight:700;text-decoration:none;background:#6D4AFF;color:#fff;border:2px solid #6D4AFF}
 .btn:hover{filter:brightness(1.12)}
 
 section{padding:76px 0}
@@ -77,7 +77,7 @@ section{padding:76px 0}
 
 /* team */
 .person{text-align:center}
-.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;background:#EEEAF7;display:grid;place-items:center;font-size:38px;font-weight:800;color:var(--accent);position:relative;overflow:hidden}
+.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;background:#2D2280;display:grid;place-items:center;font-size:38px;font-weight:800;color:var(--accent);position:relative;overflow:hidden}
 .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .person span{color:var(--muted);font-size:15px;display:block}
 
@@ -105,5 +105,5 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 /* hero text sits on the violet-blue photo */
 .hero{color:#fff}
 .hero h1,.hero .lead{color:#fff}
-.hero .btn{background:#fff;border-color:#fff;color:#5233E0}
+.hero .btn{background:#fff;border-color:#fff;color:#341C8C}
 .card h3{color:var(--blue2)}

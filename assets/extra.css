@@ -1,7 +1,7 @@
 /* extra: color + motion. Everything here is disabled when the visitor prefers reduced motion. */
-.hero:not(.small){position:relative;overflow:hidden;background:radial-gradient(circle at 70% 20%,#6D4AFF,#2B59FF 70%)}
+.hero:not(.small){position:relative;overflow:hidden;background:radial-gradient(circle at 70% 20%,#341C8C,#142896 70%)}
 .hero:not(.small)::before{content:"";position:absolute;inset:-6%;z-index:0;
-  background:linear-gradient(rgba(109,74,255,.82),rgba(43,89,255,.82)),url(../images/80fec9e2.jpg) center/cover no-repeat;
+  background:linear-gradient(rgba(52,28,140,.86),rgba(20,40,150,.86)),url(../images/80fec9e2.jpg) center/cover no-repeat;
   animation:kb 26s ease-in-out infinite alternate}
 .hero:not(.small) .wrap{position:relative;z-index:1}
 @keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,1.5%)}}
@@ -11,12 +11,12 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 .hero h1::after{content:none}
 
 .card{transition:transform .35s ease,box-shadow .35s ease}
-.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(109,74,255,.18);border-color:rgba(109,74,255,.55)}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(0,0,0,.35);border-color:rgba(183,162,255,.6)}
 .btn{transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(109,74,255,.28)}
 
 
-.slot{background:linear-gradient(110deg,#FFFFFF 30%,#EAE6FB 50%,#FFFFFF 70%);background-size:220% 100%;animation:shine 3.2s linear infinite}
+.slot{background:linear-gradient(110deg,#2D2280 30%,#382B95 50%,#2D2280 70%);background-size:220% 100%;animation:shine 3.2s linear infinite}
 @keyframes shine{from{background-position:120% 0}to{background-position:-120% 0}}
 
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
@@ -38,7 +38,7 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 
 /* "...and many more" banner */
 .many{margin-top:40px;padding:46px 26px;border-radius:26px;text-align:center;position:relative;overflow:hidden;border:1px solid var(--line);
-  background:linear-gradient(120deg,#6D4AFF,#2B59FF)}
+  background:linear-gradient(120deg,#4B2BC4,#1F3FC4)}
 .many-title{font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:700;font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:0;
   background:linear-gradient(90deg,#FFFFFF,#D9D0FF 50%,#FFFFFF);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
 .many p{max-width:640px;margin:16px auto 0;color:#fff;font-size:clamp(17px,2vw,20px)}
