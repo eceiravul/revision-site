@@ -1,22 +1,24 @@
 /* extra: color + motion. Everything here is disabled when the visitor prefers reduced motion. */
-.hero:not(.small){position:relative;overflow:hidden;background:radial-gradient(circle at 70% 20%,#341C8C,#142896 70%)}
+.hero:not(.small){position:relative;overflow:hidden;background:radial-gradient(circle at 70% 20%,#1b2a78,#0a0e2a 70%)}
 .hero:not(.small)::before{content:"";position:absolute;inset:-6%;z-index:0;
   background:linear-gradient(rgba(10,14,42,.5),rgba(10,14,42,.82)),url(../images/80fec9e2.jpg) center/cover no-repeat;
   animation:kb 26s ease-in-out infinite alternate}
 .hero:not(.small) .wrap{position:relative;z-index:1}
 @keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,1.5%)}}
 
-h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-radius:4px;background:var(--accent)}
+h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-radius:4px;background:#58d6ff}
 .center h2::after{margin-left:auto;margin-right:auto}
 .hero h1::after{content:none}
 
+.card:not(.flat):nth-child(3n+2){background:linear-gradient(135deg,#3a1d8f,#2457d6)}
+.card:not(.flat):nth-child(3n){background:linear-gradient(135deg,#0b7f8f,#2457d6)}
 .card{transition:transform .35s ease,box-shadow .35s ease}
-.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(0,0,0,.35);border-color:rgba(183,162,255,.6)}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(36,87,214,.35)}
 .btn{transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(109,74,255,.28)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(88,214,255,.35)}
 
 
-.slot{background:linear-gradient(110deg,#2D2280 30%,#382B95 50%,#2D2280 70%);background-size:220% 100%;animation:shine 3.2s linear infinite}
+.slot{background:linear-gradient(110deg,var(--navy2) 30%,#1a2160 50%,var(--navy2) 70%);background-size:220% 100%;animation:shine 3.2s linear infinite}
 @keyframes shine{from{background-position:120% 0}to{background-position:-120% 0}}
 
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
@@ -38,12 +40,12 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 
 /* "...and many more" banner */
 .many{margin-top:40px;padding:46px 26px;border-radius:26px;text-align:center;position:relative;overflow:hidden;border:1px solid var(--line);
-  background:linear-gradient(120deg,#4B2BC4,#1F3FC4)}
+  background:radial-gradient(circle at 15% 0%,rgba(88,214,255,.22),transparent 55%),radial-gradient(circle at 95% 100%,rgba(36,87,214,.38),transparent 55%),var(--navy2)}
 .many-title{font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:700;font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:0;
-  background:linear-gradient(90deg,#FFFFFF,#D9D0FF 50%,#FFFFFF);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
-.many p{max-width:640px;margin:16px auto 0;color:#fff;font-size:clamp(17px,2vw,20px)}
+  background:linear-gradient(90deg,#58d6ff,#eef1ff 50%,#58d6ff);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
+.many p{max-width:640px;margin:16px auto 0;color:var(--muted);font-size:clamp(17px,2vw,20px)}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
-.chips li{padding:9px 18px;border:1px solid rgba(255,255,255,.6);border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-weight:600;font-size:15px;animation:floaty 5s ease-in-out infinite}
+.chips li{padding:9px 18px;border:1px solid rgba(88,214,255,.45);border-radius:999px;background:rgba(88,214,255,.08);color:#dff6ff;font-weight:600;font-size:15px;animation:floaty 5s ease-in-out infinite}
 .chips li:nth-child(even){animation-delay:-2.5s}
 .chips li:nth-child(3n){animation-delay:-1.2s}
 @keyframes sheen{to{background-position:200% center}}
@@ -55,31 +57,3 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 @media (prefers-reduced-motion:reduce){.many-title,.chips li{animation:none}.many-title{background-position:0 0}}
 
 @media (min-width:861px){.g4.team{grid-template-columns:repeat(5,1fr)}}
-
-/* colour mix: deep blue sections alternate with light lavender ones */
-.band{--text:#1B1250;--muted:#463D78;--line:#CFC2F5;--accent:#6D4AFF;--navy2:#E9E2FF;--blue1:#FFFFFF;--blue2:#3347D1;color:var(--text)}
-.card:not(.flat):nth-child(3n+1){background:#3B2A96;border-color:#5946BC}
-.card:not(.flat):nth-child(3n+2){background:#1F3FA6;border-color:#3C5CC4}
-.card:not(.flat):nth-child(3n){background:#5B3DB5;border-color:#7A5DD0}
-.card:not(.flat) h3{color:#fff}
-.band .card:not(.flat):nth-child(3n+1){background:#fff;border-color:#CFC2F5}
-.band .card:not(.flat):nth-child(3n+2){background:#DCE4FF;border-color:#B9C8F8}
-.band .card:not(.flat):nth-child(3n){background:#D9CCFF;border-color:#BFA9F8}
-.band .card:not(.flat) h3{color:var(--blue2)}
-.band .slot{background:linear-gradient(110deg,#fff 30%,#F3EFFF 50%,#fff 70%);background-size:220% 100%}
-.band .avatar{background:#fff}
-.band .card.flat{background:#fff}
-
-/* sub-page headers: lighter veil so the iris stays crisp */
-.hero.small{background:linear-gradient(rgba(10,14,42,.04),rgba(10,14,42,.14)),url(../images/80fec9e2.jpg) center/cover no-repeat}
-.hero.small h1,.hero.small .lead{text-shadow:0 1px 3px #000,0 2px 16px rgba(0,0,0,.95),0 0 32px rgba(0,0,0,.8)}
-
-/* About Us: medium purple instead of light lavender */
-.about .band{--text:#FFFFFF;--muted:#E0D9FF;--line:#43359E;--accent:#C9B8FF;--navy2:#1F1766;--blue1:#2F2582;--blue2:#C7D4FF}
-.about .band .card:not(.flat):nth-child(3n+1){background:#35248A;border-color:#503CA8}
-.about .band .card:not(.flat):nth-child(3n+2){background:#1D358C;border-color:#3450AC}
-.about .band .card:not(.flat):nth-child(3n){background:#4C3298;border-color:#6A4EB6}
-.about .band .card:not(.flat) h3{color:#fff}
-.about .band .card.flat{background:#2F2582}
-.about .band .avatar{background:#3A2E96;color:#fff}
-.about section.band{background:#1F1766}
