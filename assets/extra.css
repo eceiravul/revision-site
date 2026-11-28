@@ -1,7 +1,7 @@
 /* extra: color + motion. Everything here is disabled when the visitor prefers reduced motion. */
 .hero:not(.small){position:relative;overflow:hidden;background:radial-gradient(circle at 70% 20%,#341C8C,#142896 70%)}
 .hero:not(.small)::before{content:"";position:absolute;inset:-6%;z-index:0;
-  background:linear-gradient(rgba(52,28,140,.86),rgba(20,40,150,.86)),url(../images/80fec9e2.jpg) center/cover no-repeat;
+  background:linear-gradient(rgba(10,14,42,.5),rgba(10,14,42,.82)),url(../images/80fec9e2.jpg) center/cover no-repeat;
   animation:kb 26s ease-in-out infinite alternate}
 .hero:not(.small) .wrap{position:relative;z-index:1}
 @keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,1.5%)}}
