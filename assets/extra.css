@@ -58,17 +58,8 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 
 @media (min-width:861px){.g4.team{grid-template-columns:repeat(5,1fr)}}
 
-/* expert meetings */
-.experts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px;text-align:left}
-.expert{background:var(--navy);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
-.expert .avatar{width:64px;height:64px;font-size:22px;margin:0}
-.expert h3{margin:0}
-.expert p{color:var(--muted);font-size:15.5px;margin:0}
-.expert .role{color:var(--accent);font-size:14.5px}
-.expert .tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.expert .tags li{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
-.expert h4{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--warm)}
-.expert ol{padding-left:20px;font-size:15px}
-.expert ol li{margin-bottom:6px}
-.expert>a{margin-top:auto;font-size:15px}
-@media (max-width:860px){.experts{grid-template-columns:1fr}}
+/* expert meeting photos in the timeline */
+.tl img{display:block;margin-top:14px;border-radius:12px;max-width:100%;height:auto}
+.tl img.portrait{width:190px;aspect-ratio:4/5;object-fit:cover}
+.tl img.shot{width:100%}
+.tl .nophoto{margin-top:14px;width:190px;aspect-ratio:4/5;border:1px dashed var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:14px;padding:12px}
