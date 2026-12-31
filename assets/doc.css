@@ -24,3 +24,9 @@
 .sheet h2{margin-top:26px}
 .sheet h2:first-child{margin-top:0}
 @media print{.reveal{opacity:1!important;transform:none!important}}
+/* team: three on top, Duru and Ece together below */
+.people{grid-template-columns:repeat(6,1fr);gap:16px 8px}
+.people>div{grid-column:span 2;min-width:0}
+.people>div:nth-child(4){grid-column:2/span 2}
+.people>div:nth-child(5){grid-column:4/span 2}
+.people img{max-width:100%;height:auto;aspect-ratio:1}

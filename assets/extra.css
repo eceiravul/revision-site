@@ -70,3 +70,9 @@ h2::after{content:"";display:block;width:64px;height:4px;margin:12px 0 0;border-
 .protos img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
 .protos figcaption{margin-top:8px;color:var(--muted);font-size:15px}
 @media (max-width:860px){.protos{grid-template-columns:repeat(2,1fr);gap:10px}}
+/* team: three on top, Duru and Ece together below */
+.grid.g4.team{grid-template-columns:repeat(6,1fr);gap:20px 8px}
+.team>.person{grid-column:span 2;min-width:0}
+.team>.person:nth-child(4){grid-column:2/span 2}
+.team>.person:nth-child(5){grid-column:4/span 2}
+.person img.avatar{max-width:100%;height:auto;aspect-ratio:1}
