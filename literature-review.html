@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Literature Review | Lucid | ReVision</title>
+<meta name="description" content="Research behind ReVision, reviewed by Team Lucid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=20">
+<link rel="stylesheet" href="assets/extra.css?v=21">
+<link rel="stylesheet" href="assets/doc.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="logo" href="index.html">Lucid <span>|</span> ReVision</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about-us.html">About Us</a></li>
+    <li><a href="product.html">Product</a></li>
+    <li><a href="our-work.html">Our Work</a></li>
+    <li><a href="impact.html">Impact</a></li>
+  </ul></nav>
+</div></header>
+
+<main id="main"><div class="doc">
+<div class="doc-actions"><a class="btn" href="index.html">Back to Home</a><button class="btn" type="button" onclick="window.print()">Print or save as PDF</button></div>
+<section class="sheet cover"><p class="kicker">Team Lucid · Conrad Challenge 2026-27</p><h1>Literature Review</h1><p>Noticing mental fatigue with wearable sensing</p><p>eceiravul.github.io/revision-site</p></section>
+<section class="sheet"><h2>Abstract</h2>
+<p>Mental fatigue is a drop in mental efficiency after long periods of mental effort, which can affect attention and reaction time. This review looks at what published research says about noticing it with sensors that could sit in a pair of glasses. It covers eye measures, the effect of light and visual content on the pupil, heart signals and visual clutter. The studies support combining several signals and also show that no single measure is enough.</p>
+<h2>Why It Matters</h2>
+<p>In a study of 7051 employees, people who reported the most fatigue and the greatest need for recovery had a higher risk of being injured in an accident at work during the following year [1].</p></section>
+<section class="sheet"><h2>Eye Measures</h2>
+<p>A systematic review of 34 studies identified 21 eye-based features used to measure mental fatigue [2]. Saccades, the quick jumps of the eye, were the most promising group. The authors found that pupil size could indicate fatigue in controlled conditions and that blinks should be used with caution. They also noted that studies used very different methods, which makes comparison difficult.</p>
+<h2>Light and the Pupil</h2>
+<p>The pupil reacts to light as well as to mental effort. One study built a simple model that estimated mental workload from pupil diameter independently of lighting in 75% of the tested conditions [3]. A later open-source toolkit models how changes in brightness and contrast move the pupil, so that these effects can be subtracted [4]. This is why ReVision plans to record ambient light next to the eye signals.</p></section>
+<section class="sheet"><h2>Heart Signals</h2>
+<p>In a laboratory task of about an hour and a half, reported fatigue rose while heart rate fell and heart rate variability increased [5]. A group watching documentaries also showed changes in several of these values, so a fair comparison is needed. Other work has studied whether heart signals can separate levels of mental workload in an ordinary office day [6].</p>
+<p>A review of 58 articles concluded that no single physiological measure clearly separates levels of mental workload [7].</p>
+<h2>Visual Clutter</h2>
+<p>A busy view makes it harder to find and follow what matters. Feature Congestion is a published measure that estimates clutter from an image and matches how people perform when searching [8]. ReVision plans to use it on the outward camera images.</p></section>
+<section class="sheet"><h2>Wearables and Their Limits</h2>
+<p>A review of 60 studies on wearable fatigue monitoring found that wearables are promising for continuous measurement, but that most studies were short and done in laboratories [9].</p>
+<h2>What This Means for ReVision</h2>
+<ul><li>Combine eye, body and environment signals instead of trusting one.</li>
+<li>Compare each wearer with their own starting level.</li>
+<li>Take light into account before reading anything into pupil size.</li>
+<li>Test in real working conditions and include a fair comparison.</li>
+<li>Present results as suggestions, never as a diagnosis.</li></ul>
+<p class="status">ReVision has not yet shown that it can detect fatigue accurately. These studies guide our design and testing.</p></section>
+<section class="sheet"><h2>References</h2><ol>
+<li>Swaen, G. M. H. et al. (2003). Fatigue as a risk factor for being injured in an occupational accident. Occupational and Environmental Medicine, 60. <a href="https://doi.org/10.1136/oem.60.suppl_1.i88" target="_blank" rel="noopener">https://doi.org/10.1136/oem.60.suppl_1.i88</a></li>
+<li>Bafna, T. and Hansen, J. P. (2021). Mental fatigue measurement using eye metrics. Psychophysiology, 58. <a href="https://doi.org/10.1111/psyp.13828" target="_blank" rel="noopener">https://doi.org/10.1111/psyp.13828</a></li>
+<li>Pfleging, B. et al. (2016). A model relating pupil diameter to mental workload and lighting conditions. CHI 2016. <a href="https://doi.org/10.1145/2858036.2858117" target="_blank" rel="noopener">https://doi.org/10.1145/2858036.2858117</a></li>
+<li>Cai, Y. et al. (2023). Open-DPSM. Behavior Research Methods, 56. <a href="https://doi.org/10.3758/s13428-023-02292-1" target="_blank" rel="noopener">https://doi.org/10.3758/s13428-023-02292-1</a></li>
+<li>Matuz, A. et al. (2021). Enhanced cardiac vagal tone in mental fatigue. PLoS ONE, 16. <a href="https://doi.org/10.1371/journal.pone.0238670" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pone.0238670</a></li>
+<li>Cinaz, B. et al. (2013). Monitoring of mental workload levels during an everyday life office-work scenario. Personal and Ubiquitous Computing, 17. <a href="https://doi.org/10.1007/s00779-011-0466-1" target="_blank" rel="noopener">https://doi.org/10.1007/s00779-011-0466-1</a></li>
+<li>Charles, R. L. and Nixon, J. (2019). Measuring mental workload using physiological measures. Applied Ergonomics, 74. <a href="https://doi.org/10.1016/j.apergo.2018.08.028" target="_blank" rel="noopener">https://doi.org/10.1016/j.apergo.2018.08.028</a></li>
+<li>Rosenholtz, R., Li, Y. and Nakano, L. (2007). Measuring visual clutter. Journal of Vision, 7. <a href="https://doi.org/10.1167/7.2.17" target="_blank" rel="noopener">https://doi.org/10.1167/7.2.17</a></li>
+<li>Adão Martins, N. R. et al. (2021). Fatigue monitoring through wearables. Frontiers in Physiology, 12. <a href="https://doi.org/10.3389/fphys.2021.790292" target="_blank" rel="noopener">https://doi.org/10.3389/fphys.2021.790292</a></li>
+</ol></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div>© 2026 Lucid | ReVision</div>
+  <div>A student project for the Conrad Challenge · Photos: Unsplash</div>
+</div></footer>
+<script src="assets/site.js?v=3"></script>
+<script src="assets/extra.js?v=7" defer></script>
+</body>
+</html>

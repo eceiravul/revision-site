@@ -1,0 +1,26 @@
+/* booklet, literature review, user guide */
+.doc{max-width:820px;margin:0 auto;padding:28px 20px 60px}
+.sheet{background:#fff;color:#1b1f36;border-radius:14px;padding:44px 48px;margin-bottom:22px;line-height:1.7}
+.sheet h2,.sheet h3,.sheet h4{color:#1b2a78;text-align:left;margin:0 0 10px}
+.sheet h3{margin-top:22px}
+.sheet p,.sheet li{color:#1b1f36;font-size:1rem}
+.sheet a{color:#2457d6;word-break:break-word}
+.sheet.cover{background:linear-gradient(150deg,#0a0e2a,#1b2a78 70%,#2457d6);text-align:center;padding:90px 30px}
+.sheet.cover h1,.sheet.cover p{color:#fff}
+.sheet.cover .kicker{color:#58d6ff;letter-spacing:.18em;text-transform:uppercase;font-size:.85rem}
+.sheet img{display:block;width:100%;height:auto;border-radius:10px;margin:14px 0}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;text-align:center;margin-top:18px}
+.people img{width:110px;height:110px;object-fit:cover;border-radius:50%;margin:0 auto 8px}
+.people p{margin:0;font-size:.9rem;line-height:1.4}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gallery img{margin:0}
+.sheet table{width:100%;border-collapse:collapse;font-size:.95rem}
+.sheet th,.sheet td{border-bottom:1px solid #dde1f3;padding:8px 6px;text-align:left;vertical-align:top}
+.status{border-left:4px solid #ffb454;background:#fff6e8;padding:10px 14px;border-radius:6px}
+.doc-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:22px}
+@media(max-width:600px){.sheet{padding:28px 20px}.gallery{grid-template-columns:1fr}.sheet table{font-size:.85rem}}
+@media print{header,footer,.doc-actions,.skip{display:none!important}body{background:#fff!important}.doc{padding:0;max-width:none}
+.sheet{border-radius:0;margin:0;break-after:page}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.sheet h2{margin-top:26px}
+.sheet h2:first-child{margin-top:0}
+@media print{.reveal{opacity:1!important;transform:none!important}}
